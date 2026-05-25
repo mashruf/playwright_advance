@@ -1,0 +1,29 @@
+[
+  {
+    "firstName": "Colin",
+    "lastName": "Casper",
+    "email": "Yvonne930@gmail.com",
+    "password": "7o1Lmy8XiQM0M8M",
+    "phoneNumber": "01538703620",
+    "address": "Ernsercester",
+    "gender": "Male"
+  },
+  {
+    "firstName": "Christopher",
+    "lastName": "Lynch",
+    "email": "Brennon665@gmail.com",
+    "password": "1hbaOKBmwEKq8uO",
+    "phoneNumber": "01535783886",
+    "address": "West Chesley",
+    "gender": "Male"
+  },
+  {
+    "firstName": "Jovan",
+    "lastName": "Romaguera",
+    "email": "Sylvia899@gmail.com",
+    "password": "DPQCvwKv4YqLzQ9",
+    "phoneNumber": "01575753529",
+    "address": "Wendellhaven",
+    "gender": "Male"
+  }
+]
